@@ -1,0 +1,12 @@
+{
+  "name": "SwachhSathi Waste Management Platform",
+  "description": "AI-powered municipal solid waste management and circular economy platform using IBM Granite.",
+  "version": "1.0.0",
+  "author": "Jay Patel",
+  "technology": [
+    "React",
+    "Node.js",
+    "IBM Granite",
+    "IBM watsonx.ai"
+  ]
+}
